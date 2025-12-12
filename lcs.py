@@ -3,7 +3,7 @@ class node:
         self.data = x
         self.left = None
         self.right = None
-def preorder (root):
+def preorder (root): 
     if root!=None:
          preorder(root.left)
          print(root.data)
